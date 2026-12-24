@@ -7,12 +7,12 @@ each release can be copied into the media library directly. Everything here is a
 
 - `rce-app-vN.txt`: the reader program (one English header line, then the program, base64-encoded).
 - For each book 1–7:
-  - `rce-bookN-v12.txt`: the text, words, grammar and dictionary forms.
-  - `rce-bookN-dict-v10.txt`: Monier-Williams entries and declension and conjugation tables.
+  - `rce-bookN-v13.txt`: the text, words, grammar and dictionary forms.
+  - `rce-bookN-dict-v11.txt`: Monier-Williams entries and declension and conjugation tables.
   - `rce-bookN-changes-v4.txt`: every line that differs from GRETIL, with the reason.
-  - `rce-bookN-senses-v4.txt`: the senses that Monier-Williams and the Petersburg dictionary cite from the Rāmāyaṇa.
+  - `rce-bookN-senses-v5.txt`: the senses that Monier-Williams and the Petersburg dictionary cite from the Rāmāyaṇa.
 - For the whole text:
-  - `rce-index-v5.txt`: every dictionary form, how often it occurs in each book, and where first.
+  - `rce-index-v6.txt`: every dictionary form, how often it occurs in each book, and where first.
   - `rce-alltext-v2.txt`: the reading text of all seven books, for search.
 
 Each file is plain text: one English header line, then JSON (or base64 for the program).
