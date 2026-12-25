@@ -20,3 +20,5 @@ Each file is plain text: one English header line, then JSON (or base64 for the p
 Sources: the Baroda Critical Edition (1960–75), checked against the printed volumes; word analyses from the Digital Corpus of Sanskrit
 (Oliver Hellwig, CC BY 4.0); Monier-Williams, *A Sanskrit–English Dictionary* (1899); Böhtlingk and Roth, *Sanskrit-Wörterbuch*
 (1855–75). See the site's "Documentation" page for the full method and citations.
+
+`devimahatmya/` holds the same for stephensiemens.com/devimahatmya (see its README).

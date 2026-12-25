@@ -1,0 +1,10 @@
+<!-- wp:html -->
+<div id="rce"><p>Loading the Devī Māhātmya…</p></div>
+<script>
+(function(){var b='/wp-content/uploads/2026/12/';window.RCE_BASE=b;window.RCE_VER=2;function get(n){return fetch(b+n+'?v=1').then(function(r){if(!r.ok)throw new Error(r.status);return r.text();});}get('dm-app-v1.txt').then(function(t){var s=atob(t.slice(t.indexOf('\n')+1).trim()),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);(new Function(new TextDecoder().decode(u)))();}).catch(function(e){document.getElementById('rce').textContent='The Devī Māhātmya page could not load ('+e.message+').';});})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>#rce{left:auto!important;width:auto!important;max-width:none!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important}</style>
+<!-- /wp:html -->
