@@ -5,3 +5,4 @@ The same relay as for the Rāmāyaṇa page: `devimahatmya/site/` holds the file
 
 - `site/dm-app-v1.txt` — the page's program (one English header line, then the program, base64-encoded). v1, 25 December 2026: the start page only.
 - `src/dm_app.js` — its source. `src/page_content_devimahatmya.html` — the content of the WordPress page (the loader).
+- `src/build_dm.sh N` writes `dm-app-vN.txt` from `dm_app.js`. `src/dm_release_helpers.js` — the helpers for publishing (WordPress page 424; Media id of v1: 423).
