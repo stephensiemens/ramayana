@@ -3,13 +3,13 @@
 The files that the reader at <https://stephensiemens.com/ramayana/> loads from its WordPress media library. They are kept here so that
 each release can be copied into the media library directly. Everything here is already public on the site.
 
-`site/` holds the current release (app v35, 26 December 2026):
+`site/` holds the current release (app v36, 26 December 2026):
 
 - `rce-app-vN.txt`: the reader program (one English header line, then the program, base64-encoded).
 - For each book 1–7:
   - `rce-bookN-v16.txt`: the text (also in roman letters with the words divided), words, grammar and dictionary forms.
   - `rce-bookN-dict-v14.txt`: Monier-Williams entries, entries of other English dictionaries for words that have no meaning from Monier-Williams, and declension and conjugation tables.
-  - `rce-bookN-changes-v7.txt`: every line that differs from GRETIL, with the reason, and every correction of the page images.
+  - `rce-bookN-changes-v8.txt`: every line that differs from GRETIL, with the reason, and every correction of the page images (with what the edition's own errata lists and printed copies have, where compared).
   - `rce-bookN-senses-v6.txt`: the senses that Monier-Williams and the Petersburg dictionary cite from the Rāmāyaṇa.
 - For the whole text:
   - `rce-index-v9.txt`: every dictionary form, how often it occurs in each book, and where first.
