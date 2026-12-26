@@ -3,7 +3,7 @@
 The files that the reader at <https://stephensiemens.com/ramayana/> loads from its WordPress media library. They are kept here so that
 each release can be copied into the media library directly. Everything here is already public on the site.
 
-`site/` holds the current release (app v32, 25 December 2026):
+`site/` holds the current release (app v33, 25 December 2026):
 
 - `rce-app-vN.txt`: the reader program (one English header line, then the program, base64-encoded).
 - For each book 1–7:
